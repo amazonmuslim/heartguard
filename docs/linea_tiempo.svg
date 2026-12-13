@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="340" viewBox="0 0 1180 340">
+<rect width="1180" height="340" fill="#ffffff"/>
+<style>text{font-family:Segoe UI,Roboto,Helvetica,Arial,sans-serif}</style>
+<text x="16" y="30" font-size="17" font-weight="600">HeartGuard - linea de tiempo de los escenarios</text>
+<text x="16" y="76" font-size="12">1. Dia normal (caminando con pulso)</text>
+<rect x="250.0" y="60" width="484.0" height="20" fill="#2e7d32"/>
+<text x="16" y="116" font-size="12">2. El reloj se cae de la muñeca</text>
+<rect x="250.0" y="100" width="352.0" height="20" fill="#2e7d32"/>
+<rect x="602.0" y="100" width="60.0" height="20" fill="#ef6c00"/>
+<rect x="662.0" y="100" width="80.0" height="20" fill="#d32f2f"/>
+<rect x="742.0" y="100" width="312.0" height="20" fill="#8e0000"/>
+<polygon points="602.0,122 597.0,130 607.0,130" fill="#ef6c00"/>
+<polygon points="742.0,98 737.0,90 747.0,90" fill="#8e0000"/>
+<text x="750.0" y="109" font-size="10" fill="#8e0000">llamada</text>
+<text x="16" y="156" font-size="12">3. Paro cardiaco con la persona inmovil</text>
+<rect x="250.0" y="140" width="112.0" height="20" fill="#2e7d32"/>
+<rect x="362.0" y="140" width="60.0" height="20" fill="#ef6c00"/>
+<rect x="422.0" y="140" width="80.0" height="20" fill="#d32f2f"/>
+<rect x="502.0" y="140" width="312.0" height="20" fill="#8e0000"/>
+<polygon points="362.0,162 357.0,170 367.0,170" fill="#ef6c00"/>
+<polygon points="502.0,138 497.0,130 507.0,130" fill="#8e0000"/>
+<text x="510.0" y="149" font-size="10" fill="#8e0000">llamada</text>
+<text x="16" y="196" font-size="12">4. Paro cardiaco con caida</text>
+<rect x="250.0" y="180" width="312.0" height="20" fill="#2e7d32"/>
+<rect x="562.0" y="180" width="60.0" height="20" fill="#ef6c00"/>
+<rect x="622.0" y="180" width="80.0" height="20" fill="#d32f2f"/>
+<rect x="702.0" y="180" width="352.0" height="20" fill="#8e0000"/>
+<polygon points="562.0,202 557.0,210 567.0,210" fill="#ef6c00"/>
+<polygon points="702.0,178 697.0,170 707.0,170" fill="#8e0000"/>
+<text x="710.0" y="189" font-size="10" fill="#8e0000">llamada</text>
+<text x="16" y="236" font-size="12">5. El usuario se quita el reloj</text>
+<rect x="250.0" y="220" width="156.0" height="20" fill="#2e7d32"/>
+<rect x="406.0" y="220" width="52.0" height="20" fill="#f9a825"/>
+<rect x="458.0" y="220" width="276.0" height="20" fill="#1565c0"/>
+<text x="16" y="276" font-size="12">6. El usuario responde a los hapticos</text>
+<rect x="250.0" y="260" width="112.0" height="20" fill="#2e7d32"/>
+<rect x="362.0" y="260" width="8.0" height="20" fill="#ef6c00"/>
+<rect x="370.0" y="260" width="244.0" height="20" fill="#6a1b9a"/>
+<polygon points="362.0,282 357.0,290 367.0,290" fill="#ef6c00"/>
+<text x="16" y="316" font-size="12">7. El reloj nunca estuvo en la muñeca</text>
+<rect x="250.0" y="300" width="364.0" height="20" fill="#2e7d32"/>
+<rect x="250" y="310" width="12" height="12" fill="#2e7d32"/>
+<text x="266" y="320" font-size="10">vigilando</text>
+<rect x="328" y="310" width="12" height="12" fill="#f9a825"/>
+<text x="344" y="320" font-size="10">reloj caido/suelto</text>
+<rect x="460" y="310" width="12" height="12" fill="#ef6c00"/>
+<text x="476" y="320" font-size="10">etapa 1 hapticos</text>
+<rect x="580" y="310" width="12" height="12" fill="#d32f2f"/>
+<text x="596" y="320" font-size="10">etapa 2 aviso</text>
+<rect x="682" y="310" width="12" height="12" fill="#8e0000"/>
+<text x="698" y="320" font-size="10">etapa 3 llamada</text>
+<rect x="796" y="310" width="12" height="12" fill="#1565c0"/>
+<text x="812" y="320" font-size="10">resuelto</text>
+<rect x="868" y="310" width="12" height="12" fill="#6a1b9a"/>
+<text x="884" y="320" font-size="10">cancelado</text>
+<text x="16" y="332" font-size="11" fill="#555">Triangulo naranja = arranque de la alerta. Triangulo rojo = llamada a emergencias.</text>
+</svg>
